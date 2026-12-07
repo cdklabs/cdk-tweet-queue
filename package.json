@@ -57,7 +57,7 @@
     "aws-cdk": "^2.20.0",
     "aws-cdk-lib": "2.236.0",
     "aws-sdk": "^2.1693.0",
-    "cdklabs-projen-project-types": "^0.6.23",
+    "cdklabs-projen-project-types": "^0.6.24",
     "commit-and-tag-version": "^13",
     "esbuild": "^0.28.2",
     "eslint": "^9",
@@ -70,7 +70,7 @@
     "jsii-docgen": "^10.5.0",
     "jsii-pacmak": "^1.143.0",
     "jsii-rosetta": "~5.9.78",
-    "projen": "^0.105.15",
+    "projen": "^0.105.24",
     "ts-node": "^10.9.2",
     "twitter": "^1.7.1",
     "typescript": "^5.9.3"
