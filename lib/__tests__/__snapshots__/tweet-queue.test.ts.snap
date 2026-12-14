@@ -52,7 +52,7 @@ Object {
           "S3Bucket": Object {
             "Fn::Sub": "cdk-hnb659fds-assets-\${AWS::AccountId}-\${AWS::Region}",
           },
-          "S3Key": "d42c5b62aa50cf70d61800bac5330677453fe1f760e1ec5f94ffd4b9a23dd758.zip",
+          "S3Key": "4dd1c69606b61af20f34d47f7697a45182680cb367e27b11c88c051bd5fa18b8.zip",
         },
         "Environment": Object {
           "Variables": Object {
